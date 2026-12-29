@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_e32a29ccc51ec1ff410dd41b034a23e4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+<div style="position: fixed; bottom: 30px; left: 30px; z-index: 9999;
+            background: white; padding: 10px; border: 1px solid grey;">
+<b>Топ-5 зон за індексом недоступності</b><br>
+<span style="color: red;">&#9679;</span> центр поштової зони
+</div>
+    
+            <div class="folium-map" id="map_e32a29ccc51ec1ff410dd41b034a23e4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_e32a29ccc51ec1ff410dd41b034a23e4 = L.map(
+                "map_e32a29ccc51ec1ff410dd41b034a23e4",
+                {
+                    center: [40.72, -73.95],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_8740b97f64eb85239dbaed241884d5a0 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_8740b97f64eb85239dbaed241884d5a0.addTo(map_e32a29ccc51ec1ff410dd41b034a23e4);
+        
+    
+            var circle_marker_09df5984b8b33153c2d7e50949066fbc = L.circleMarker(
+                [40.599329, -74.166465],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e32a29ccc51ec1ff410dd41b034a23e4);
+        
+    
+        var popup_2f152c4a41127d7d5af25de1f072617a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54f3aea406882eec0f7abf24b48f654c = $(`<div id="html_54f3aea406882eec0f7abf24b48f654c" style="width: 100.0%; height: 100.0%;">10314: індекс 0.61</div>`)[0];
+                popup_2f152c4a41127d7d5af25de1f072617a.setContent(html_54f3aea406882eec0f7abf24b48f654c);
+            
+        
+
+        circle_marker_09df5984b8b33153c2d7e50949066fbc.bindPopup(popup_2f152c4a41127d7d5af25de1f072617a)
+        ;
+
+        
+    
+    
+            var circle_marker_d88ff04b30f7d932b51a9144d1d529ce = L.circleMarker(
+                [40.63213, -74.169102],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e32a29ccc51ec1ff410dd41b034a23e4);
+        
+    
+        var popup_b46a38a7a3274ee0427d2fd955323b76 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c440bc2e34a19fc8dd017865204a9d7d = $(`<div id="html_c440bc2e34a19fc8dd017865204a9d7d" style="width: 100.0%; height: 100.0%;">10303: індекс 0.60</div>`)[0];
+                popup_b46a38a7a3274ee0427d2fd955323b76.setContent(html_c440bc2e34a19fc8dd017865204a9d7d);
+            
+        
+
+        circle_marker_d88ff04b30f7d932b51a9144d1d529ce.bindPopup(popup_b46a38a7a3274ee0427d2fd955323b76)
+        ;
+
+        
+    
+    
+            var circle_marker_ae223226ef0fdad47e84551fd798add9 = L.circleMarker(
+                [40.607019, -73.910741],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e32a29ccc51ec1ff410dd41b034a23e4);
+        
+    
+        var popup_5f2b0e80beffc0f74f390be3edf4bbb9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7d368611f373b9d0619385a9280b5c16 = $(`<div id="html_7d368611f373b9d0619385a9280b5c16" style="width: 100.0%; height: 100.0%;">11234: індекс 0.55</div>`)[0];
+                popup_5f2b0e80beffc0f74f390be3edf4bbb9.setContent(html_7d368611f373b9d0619385a9280b5c16);
+            
+        
+
+        circle_marker_ae223226ef0fdad47e84551fd798add9.bindPopup(popup_5f2b0e80beffc0f74f390be3edf4bbb9)
+        ;
+
+        
+    
+    
+            var circle_marker_30cb7472ea78e74517f77f0efd1d2f6c = L.circleMarker(
+                [40.660813, -73.736078],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e32a29ccc51ec1ff410dd41b034a23e4);
+        
+    
+        var popup_9c5c55ea7cec96d81c9131c703e5863d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d20c0bb3cc9f2a3dc0091dcc64cbb81b = $(`<div id="html_d20c0bb3cc9f2a3dc0091dcc64cbb81b" style="width: 100.0%; height: 100.0%;">11422: індекс 0.55</div>`)[0];
+                popup_9c5c55ea7cec96d81c9131c703e5863d.setContent(html_d20c0bb3cc9f2a3dc0091dcc64cbb81b);
+            
+        
+
+        circle_marker_30cb7472ea78e74517f77f0efd1d2f6c.bindPopup(popup_9c5c55ea7cec96d81c9131c703e5863d)
+        ;
+
+        
+    
+    
+            var circle_marker_5b4daf5cd2379b10eb947e8b29f7e197 = L.circleMarker(
+                [40.669742, -73.750838],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_e32a29ccc51ec1ff410dd41b034a23e4);
+        
+    
+        var popup_a2be6b121b805eb9cad8b7253696444d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6a076c92a0b5fbefecda54bd5b95fd2 = $(`<div id="html_b6a076c92a0b5fbefecda54bd5b95fd2" style="width: 100.0%; height: 100.0%;">11413: індекс 0.53</div>`)[0];
+                popup_a2be6b121b805eb9cad8b7253696444d.setContent(html_b6a076c92a0b5fbefecda54bd5b95fd2);
+            
+        
+
+        circle_marker_5b4daf5cd2379b10eb947e8b29f7e197.bindPopup(popup_a2be6b121b805eb9cad8b7253696444d)
+        ;
+
+        
+    
+</script>
+</html>
